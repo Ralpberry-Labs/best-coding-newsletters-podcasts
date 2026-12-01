@@ -1,0 +1,6 @@
+title: "Best Coding Newsletters, Podcasts and Blogs for Developers (2027 Edition)"
+description: "Best coding newsletters, podcasts and blogs for software developers in 2027: general dev news, JavaScript, Python, Go, Rust, system design, DevOps, security, AI and engineering leadership, with best picks and starter packs by role."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
